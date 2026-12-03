@@ -1,0 +1,19 @@
+{
+  "name": "release-check-sample",
+  "version": "1.0.0",
+  "description": "Update-available checker: build codes, SemVer precedence, mandatory and minimum-supported releases, wall-clock snooze",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "5.6.3"
+  }
+}
