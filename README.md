@@ -111,20 +111,19 @@ Design rules that run through the code:
 
 ## Tech stack
 
-| Layer | Technology | Version |
-|---|---|---|
-| Website | Angular, Angular SSR (build-time pre-rendering), service worker | 19 |
-| Website | TypeScript, Bootstrap, Angular Material | 5.5 / 5.3 / 19 |
-| Website | Firebase JS SDK (Auth, Firestore, Storage) | 11 |
-| Android | Kotlin, Jetpack Compose (Material 3), Navigation Compose | Compose BOM 2025.06 |
-| Android | Hilt (DI), Room (offline catalogue, installed apps), WorkManager | Hilt 2.56 |
-| Android | Credential Manager (Google sign-in), Firebase Android SDK | Firebase BOM 32.7 |
-| Android | minSdk / targetSdk / compileSdk, JVM | 24 / 34 / 35, Java 17 |
-| Backend | Cloud Functions (2nd gen), Express, firebase-admin | Node.js 20 / Express 4 / admin 12 |
-| Backend | APK manifest reader, sharp (WebP thumbnails), busboy (uploads) | - / 0.35 / 1.6 |
-| Email | Serverless function (Node.js), fixed templates | Node.js 20+ |
-| Tests | Jasmine + Karma (web), Node test runner (scripts, email function), JUnit (Android) | - |
-| CI | GitHub Actions: web build and deploy; Android debug build, unit tests and lint | - |
+| Layer | Technology |
+|---|---|
+| Website | Angular, Angular SSR (build-time pre-rendering), service worker |
+| Website | TypeScript, Bootstrap, Angular Material |
+| Website | Firebase JS SDK (Auth, Firestore, Storage) |
+| Android | Kotlin, Jetpack Compose (Material 3), Navigation Compose |
+| Android | Hilt (DI), Room (offline catalogue, installed apps), WorkManager |
+| Android | Credential Manager (Google sign-in), Firebase Android SDK |
+| Backend | Cloud Functions (2nd gen), Express, firebase-admin |
+| Backend | APK manifest reader, sharp (WebP thumbnails), busboy (uploads) |
+| Email | Serverless function (Node.js), fixed templates |
+| Tests | Jasmine + Karma (web), Node test runner (scripts, email function), JUnit (Android) |
+| CI | GitHub Actions: web build and deploy; Android debug build, unit tests and lint |
 
 ## How we build
 
