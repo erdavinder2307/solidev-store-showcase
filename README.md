@@ -1,4 +1,16 @@
+<p align="center">
+  <img src="docs/media/banner.jpg" alt="Solidev Store: verified Android apps, a website and a native store app" width="100%">
+</p>
+
 # Solidev Store
+
+<p>
+  <a href="https://www.solidev.store"><img alt="Website" src="https://img.shields.io/badge/Website-solidev.store-2563EB"></a>
+  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white">
+  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white">
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white">
+</p>
 
 Our own Android app store: a website where you browse, read about and download Android apps, and a native store app
 that installs them and keeps the apps up to date.
@@ -12,6 +24,22 @@ Made by Solidev Electrosoft, a small product studio in India: https://solidevele
 
 - Website: https://www.solidev.store
 - Android store app: installed from the website.
+
+## Screenshots
+
+Screenshots from the live website, www.solidev.store.
+
+<p align="center">
+  <img src="docs/media/screen-1.jpg" alt="Home: Featured apps and the weekly pick" width="100%"><br>
+  <b>Home</b>: Featured apps and the weekly pick
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/media/screen-2.jpg" alt="Search: Search, filter and sort the catalogue"><br><b>Search</b>: Search, filter and sort the catalogue</td>
+    <td align="center" width="50%"><img src="docs/media/screen-3.jpg" alt="App page: Screenshots, version, size and download"><br><b>App page</b>: Screenshots, version, size and download</td>
+  </tr>
+</table>
 
 ## What it does
 
