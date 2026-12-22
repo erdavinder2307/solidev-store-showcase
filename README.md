@@ -150,7 +150,7 @@ not product code.
 
 ```bash
 cd sample
-node --test test/
+node --test
 ```
 
 ## License

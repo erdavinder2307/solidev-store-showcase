@@ -40,7 +40,7 @@ if (shouldPrompt(decision, dismissedAt, Date.now())) {
 Node.js 23.6 or newer runs the TypeScript files directly, with no build step and nothing to install:
 
 ```bash
-node --test test/
+node --test
 ```
 
 Optional type check:
